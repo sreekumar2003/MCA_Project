@@ -1,0 +1,158 @@
+
+
+
+
+
+
+
+
+
+<!-- <!DOCTYPE html>
+<html>
+
+<head>
+<title>Satellite Image Super Resolution</title>
+
+<style>
+
+/* 🌈 Background */
+body{
+    margin:0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color:white;
+    text-align:center;
+}
+
+/* 🎯 Main container */
+.main{
+    padding:40px;
+}
+
+/* 🧊 Glass card effect */
+.card{
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(10px);
+    border-radius:15px;
+    padding:20px;
+    box-shadow:0 8px 25px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease;
+}
+
+.card:hover{
+    transform: scale(1.03);
+}
+
+/* 📦 Image layout */
+.container{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    margin-top:40px;
+    flex-wrap:wrap;
+}
+
+/* 🖼️ Image styling */
+img{
+    width:370px;
+    border-radius:10px;
+    border:3px solid rgba(255,255,255,0.4);
+    image-rendering: pixelated;
+    transition: transform 0.3s ease;
+}
+
+img:hover{
+    transform: scale(1.05);
+}
+
+/* 🔘 Button */
+button{
+    padding:12px 25px;
+    font-size:16px;
+    border:none;
+    border-radius:8px;
+    background: linear-gradient(45deg, #ff7e5f, #feb47b);
+    color:white;
+    cursor:pointer;
+    transition: 0.3s;
+}
+
+button:hover{
+    transform: scale(1.1);
+    box-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* 📊 Info text */
+.info{
+    margin-top:20px;
+    font-size:18px;
+}
+
+/* ✨ Fade-in animation */
+.fade-in{
+    animation: fadeIn 1s ease-in;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform: translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform: translateY(0);
+    }
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="main">
+
+<h1>🚀 Satellite Image Super Resolution</h1>
+<p>Enhance satellite images using Deep Learning (EDSR)</p>
+
+<form method="POST" enctype="multipart/form-data">
+<input type="file" name="image" required>
+<br><br>
+<button type="submit">✨ Enhance Image</button>
+</form>
+
+{% if input_image %}
+
+<div class="container fade-in">
+
+<div class="card">
+<h3>Original Image</h3>
+<p>Resolution: {{ input_res }}</p>
+<img src="{{ input_image }}">
+</div>
+
+<div class="card">
+<h3>Enhanced Image</h3>
+<p>Resolution: {{ output_res }}</p>
+<img src="{{ output_image }}">
+</div>
+
+</div>
+
+<div class="info fade-in">
+<p>⏱ Processing Time: {{ time_taken }} seconds</p>
+</div>
+
+<br>
+
+<a href="{{ output_image }}" download>
+<button>⬇ Download Enhanced Image</button>
+</a>
+
+{% endif %}
+
+</div>
+
+</body>
+
+</html> -->
